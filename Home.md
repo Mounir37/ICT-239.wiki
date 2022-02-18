@@ -5,16 +5,13 @@
 
 Identifiant super admin :
 
-ID : **root**
-</br>
+ID : **root** </br>
 MDP : **root**
 
 Identifiant utilisateurs :
 
-ID : **cpnv**
-</br>
+ID : **cpnv** </br>
 MDP : **cpnv**
-</br>
 
 Version du serveur : Linux Debian 11.2 Bullseye
 Adresse IP du serveur : 192.168.44.129
