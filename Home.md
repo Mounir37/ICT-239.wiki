@@ -3,12 +3,18 @@
 
 ![Infrastructure Visio](./Infrastructure_visio.png)
 
-Identifiant super admin : </br>
-ID : **root**</br>
-MDP : **root**</br>
-Identifiant utilisateurs :</br>
-ID : **cpnv**</br>
-MDP : **cpnv**</br>
+Identifiant super admin :
+</br>
+ID : **root**
+</br>
+MDP : **root**
+</br>
+Identifiant utilisateurs :
+</br>
+ID : **cpnv**
+</br>
+MDP : **cpnv**
+</br>
 
 Version du serveur : Linux Debian 11.2 Bullseye
 Adresse IP du serveur : 192.168.44.129
