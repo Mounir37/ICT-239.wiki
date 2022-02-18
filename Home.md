@@ -42,9 +42,20 @@ Ensuite installez open-ssh sur la machine debian avec cette commande :
 **sudo useradd [username]**<br/>
 **sudo visudo**<br/>
 
-à la ligne ou le compte root est mis en mot de passe ALL, il faut ajouter en dessous cette commande :
+à la ligne User privilege specification inscrivez en dessous de la ligne du root cette comamnde:
 
-**<username> ALL=(ALL) NOPASSWD:ALL**
+**[username] ALL=(ALL) NOPASSWD:ALL**
+
+<H2>Désactiver le root pour une connexion ssh</H2>
+
+Avant de modifier le fichier il faut installer le paquet vim avec cette commande:
+</br>
+**sudo apt install vim**
+
+Allez, dans ce répertoire avec cette commande: </br>
+**sudo vi /etc/ssh/sshd_config** </br>
+
+une fois dans le fichier, rechercher la ligne **#PermitRootLogin [option]**,ensuite appuyer sur la touche **i** pour entrer en mode insertion et la remplacer par **PermitRootLogin no**. Pour quitter le fichier il faut faire **ESC**, puis entrer ça: **:wq!**
 
 Sources:</br>
 https://milq.github.io/enable-sudo-user-account-debian/</br>
