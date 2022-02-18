@@ -1,13 +1,14 @@
 # ICT-239
-<H1>Installation d'un serveur Web</H1>
+<H1>Installation d'un serveur Web</H1></br>
+
 ![Infrastructure Visio](./Infrastructure_visio.png)
 
-Identifiant super admin :
-ID : root
-MDP : root
-Identifiant utilisateurs :
-ID : cpnv
-MDP : cpnv
+Identifiant super admin : </br>
+ID : **root**</br>
+MDP : **root**</br>
+Identifiant utilisateurs :</br>
+ID : **cpnv**</br>
+MDP : **cpnv**</br>
 
 Version du serveur : Linux Debian 11.2 Bullseye
 Adresse IP du serveur : 192.168.44.129
@@ -45,6 +46,6 @@ Ensuite installez open-ssh sur la machine debian avec cette commande :
 
 **<username> ALL=(ALL) NOPASSWD:ALL**
 
-Sources:
-https://milq.github.io/enable-sudo-user-account-debian/
+Sources:</br>
+https://milq.github.io/enable-sudo-user-account-debian/</br>
 https://unix.stackexchange.com/questions/56765/creating-a-user-without-a-password
